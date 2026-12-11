@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+.local-deps/
+.local-run/
+.env
+.env.*
+**/.streamlit/secrets.toml
+node_modules/
+playwright-report/
+test-results/
+.DS_Store
